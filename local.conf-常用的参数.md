@@ -42,3 +42,51 @@ EXTRA_IMAGE_FEATURES ?= "debug-tweaks"
 #  "debug-tweaks"   - make an image suitable for development
 #                     e.g. ssh root access has a blank password
 ```
+
+# IMAGE_FSTYPES  & IMAGE_TYPES
+## IMAGE_FSTYPES 
+format of root filesystem.
+```
+     IMAGE_FSTYPES = "ext3 tar.bz2"
+```
+more details please read the file : poky/meta/classes/image_types.bbclass  
+## IMAGE_TYPES
+the type of filesystem.
+```
+     btrfs
+     cpio
+     cpio.gz
+     cpio.lz4
+     cpio.lzma
+     cpio.xz
+     cramfs
+     elf
+     ext2
+     ext2.bz2
+     ext2.gz
+     ext2.lzma
+     ext3
+     ext3.gz
+     ext4
+     ext4.gz
+     hdddirect
+     hddimg
+     iso
+     jffs2
+     jffs2.sum
+     multiubi
+     squashfs
+     squashfs-lzo
+     squashfs-xz
+     tar
+     tar.bz2
+     tar.gz
+     tar.lz4
+     tar.xz
+     ubi
+     ubifs
+     wic
+     wic.bz2
+     wic.gz
+     wic.lzma
+```
